@@ -1,0 +1,23 @@
+{
+  "name": "reevive-fitness-react",
+  "version": "1.0.0",
+  "description": "A Reevive Fitness Studio — React + Vite + Tailwind",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build && vite build --ssr src/entry-server.jsx --outDir dist/server && node scripts/prerender.mjs",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.0",
+    "autoprefixer": "^10.7.0",
+    "postcss": "^8.5.34",
+    "tailwindcss": "^3.4.19",
+    "vite": "^8.4.0"
+  },
+  "private": true,
+  "type": "module"
+}

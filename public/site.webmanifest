@@ -1,0 +1,17 @@
+{
+  "name": "A Reevive Fitness Studio",
+  "short_name": "A Reevive",
+  "description": "5.0★ Gym in Behala, Kolkata — Hyrox, CrossFit, Strength Conditioning, HIIT, Zumba, Yoga & Certified Trainers.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0B0C0D",
+  "theme_color": "#0B0C0D",
+  "icons": [
+    {
+      "src": "/logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
